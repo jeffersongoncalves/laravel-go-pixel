@@ -2,6 +2,10 @@
 
 # Laravel Go Pixel
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-pixel?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-pixel/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-pixel/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-pixel/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-pixel?style=flat-square)](LICENSE.md)
+
 [Meta (Facebook) Pixel](https://www.facebook.com/business/tools/meta-pixel) for [Laravel for Go](https://laravel.com/go), with its settings stored in the database: change them without a deploy.
 
 Go port of [jeffersongoncalves/laravel-pixel](https://github.com/jeffersongoncalves/laravel-pixel). The settings live in the same `settings` rows (group `pixel`), through [laravel-go-settings](https://github.com/jeffersongoncalves/laravel-go-settings), so a PHP app and a Go app can share them.
